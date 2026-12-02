@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cisco Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fila 1: Cabecera 3 columnas (Menú, Logo, Herramientas) -->
+  <nav class="navbar navbar-expand-lg bg-light border-bottom">
+    <div class="container-fluid">
+      <div class="row w-100 align-items-center text-center">
+        <div class="col-4 text-start">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Soluciones</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Soporte</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-4">
+          <a class="navbar-brand fw-bold" href="#">CISCO</a>
+        </div>
+        <div class="col-4 text-end">
+          <a href="#" class="btn btn-sm btn-outline-primary">Buscar</a>
+          <a href="#" class="btn btn-sm btn-primary">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Fila 2: Jumbotron / Card overlay en 1 columna -->
+  <div class="container-fluid p-0">
+    <div class="card text-bg-dark rounded-0">
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='520' viewBox='0 0 1600 520'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%2307182d'/><stop offset='60%25' stop-color='%230d274d'/><stop offset='100%25' stop-color='%23049fd9'/></linearGradient></defs><rect width='1600' height='520' fill='url(%23g)'/><circle cx='1280' cy='260' r='220' fill='none' stroke='%2300bceb' stroke-width='2' stroke-opacity='0.35'/><circle cx='1280' cy='260' r='150' fill='none' stroke='%236cc04a' stroke-width='2' stroke-opacity='0.45'/><path d='M950 420 L1180 220 L1380 310 L1560 110' fill='none' stroke='%2300bceb' stroke-width='3' stroke-opacity='0.5'/></svg>" class="card-img" alt="banner">
+      <div class="card-img-overlay d-flex flex-column justify-content-center">
+        <h1>Red y seguridad Cisco</h1>
+        <p>Maqueta simple hecha con el grid de Bootstrap.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Filas 3 a 8: Damero de 2 columnas (se apilan en 1 en móvil) -->
+  <div class="container my-4">
+
+    <div class="row align-items-center mb-3">
+      <div class="col-12 col-md-6">
+        <div class="card p-3">
+          <h3>Bloque 1</h3>
+          <p>Texto de prueba sobre redes.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='260' viewBox='0 0 500 260'><rect width='500' height='260' rx='12' fill='%23f4f8fb'/><rect x='190' y='25' width='120' height='45' rx='8' fill='%230d274d'/><text x='250' y='52' fill='white' font-family='Arial' font-size='13' text-anchor='middle'>Core Controller</text><line x1='250' y1='70' x2='110' y2='155' stroke='%23049fd9' stroke-width='3'/><line x1='250' y1='70' x2='250' y2='155' stroke='%23049fd9' stroke-width='3'/><line x1='250' y1='70' x2='390' y2='155' stroke='%23049fd9' stroke-width='3'/><rect x='55' y='155' width='110' height='45' rx='8' fill='%23049fd9'/><text x='110' y='182' fill='white' font-family='Arial' font-size='12' text-anchor='middle'>Campus LAN</text><rect x='195' y='155' width='110' height='45' rx='8' fill='%23049fd9'/><text x='250' y='182' fill='white' font-family='Arial' font-size='12' text-anchor='middle'>SD-WAN</text><rect x='335' y='155' width='110' height='45' rx='8' fill='%23049fd9'/><text x='390' y='182' fill='white' font-family='Arial' font-size='12' text-anchor='middle'>Data Center</text></svg>" class="img-fluid" alt="esquema 1">
+      </div>
+    </div>
+
+    <div class="row align-items-center mb-3">
+      <div class="col-12 col-md-6 order-2 order-md-1">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='260' viewBox='0 0 500 260'><rect width='500' height='260' rx='12' fill='%23f4f8fb'/><circle cx='250' cy='130' r='78' fill='none' stroke='%230d274d' stroke-width='3' stroke-dasharray='8 5'/><polygon points='250,70 298,95 298,145 250,175 202,145 202,95' fill='%23049fd9'/><text x='250' y='128' fill='white' font-family='Arial' font-size='13' font-weight='bold' text-anchor='middle'>ZERO TRUST</text><circle cx='105' cy='130' r='26' fill='%236cc04a'/><text x='105' y='134' fill='white' font-family='Arial' font-size='11' text-anchor='middle'>Usuario</text><circle cx='395' cy='130' r='26' fill='%230d274d'/><text x='395' y='134' fill='white' font-family='Arial' font-size='11' text-anchor='middle'>Cloud</text><line x1='131' y1='130' x2='202' y2='130' stroke='%236cc04a' stroke-width='3'/><line x1='298' y1='130' x2='369' y2='130' stroke='%230d274d' stroke-width='3'/></svg>" class="img-fluid" alt="esquema 2">
+      </div>
+      <div class="col-12 col-md-6 order-1 order-md-2">
+        <div class="card p-3">
+          <h3>Bloque 2</h3>
+          <p>Texto de prueba sobre seguridad.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-center mb-3">
+      <div class="col-12 col-md-6">
+        <div class="card p-3">
+          <h3>Bloque 3</h3>
+          <p>Texto de prueba sobre colaboración.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='260' viewBox='0 0 500 260'><rect width='500' height='260' rx='12' fill='%23f4f8fb'/><rect x='70' y='45' width='160' height='100' rx='10' fill='%230d274d'/><text x='150' y='100' fill='white' font-family='Arial' font-size='13' text-anchor='middle'>Sala HQ</text><rect x='270' y='45' width='160' height='100' rx='10' fill='%23049fd9'/><text x='350' y='100' fill='white' font-family='Arial' font-size='13' text-anchor='middle'>Remoto</text><rect x='145' y='175' width='210' height='45' rx='22' fill='%236cc04a'/><text x='250' y='202' fill='white' font-family='Arial' font-size='13' font-weight='bold' text-anchor='middle'>Webex Cloud AI</text><line x1='150' y1='145' x2='210' y2='175' stroke='%230d274d' stroke-width='2.5'/><line x1='350' y1='145' x2='290' y2='175' stroke='%23049fd9' stroke-width='2.5'/></svg>" class="img-fluid" alt="esquema 3">
+      </div>
+    </div>
+
+    <div class="row align-items-center mb-3">
+      <div class="col-12 col-md-6 order-2 order-md-1">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='260' viewBox='0 0 500 260'><rect width='500' height='260' rx='12' fill='%23f4f8fb'/><rect x='60' y='160' width='45' height='60' fill='%23049fd9'/><rect x='125' y='125' width='45' height='95' fill='%23049fd9'/><rect x='190' y='90' width='45' height='130' fill='%230d274d'/><rect x='255' y='60' width='45' height='160' fill='%236cc04a'/><polyline points='82,145 147,110 212,78 277,48 395,48' fill='none' stroke='%230d274d' stroke-width='3'/><circle cx='395' cy='48' r='10' fill='%236cc04a'/><text x='395' y='80' fill='%230d274d' font-family='Arial' font-size='12' text-anchor='middle'>SLA 99.99%</text></svg>" class="img-fluid" alt="esquema 4">
+      </div>
+      <div class="col-12 col-md-6 order-1 order-md-2">
+        <div class="card p-3">
+          <h3>Bloque 4</h3>
+          <p>Texto de prueba sobre cloud.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-center mb-3">
+      <div class="col-12 col-md-6">
+        <div class="card p-3">
+          <h3>Bloque 5</h3>
+          <p>Texto de prueba sobre centros de datos.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='260' viewBox='0 0 500 260'><rect width='500' height='260' rx='12' fill='%23f4f8fb'/><rect x='130' y='35' width='240' height='45' rx='6' fill='%230d274d'/><circle cx='160' cy='57' r='6' fill='%236cc04a'/><text x='260' y='62' fill='white' font-family='Arial' font-size='12' text-anchor='middle'>Nexus Spine 400G</text><rect x='130' y='105' width='240' height='45' rx='6' fill='%23049fd9'/><circle cx='160' cy='127' r='6' fill='%236cc04a'/><text x='260' y='132' fill='white' font-family='Arial' font-size='12' text-anchor='middle'>UCS Compute Node</text><rect x='130' y='175' width='240' height='45' rx='6' fill='%230d274d'/><circle cx='160' cy='197' r='6' fill='%236cc04a'/><text x='260' y='202' fill='white' font-family='Arial' font-size='12' text-anchor='middle'>GPU Cluster Fabric</text></svg>" class="img-fluid" alt="esquema 5">
+      </div>
+    </div>
+
+    <div class="row align-items-center mb-3">
+      <div class="col-12 col-md-6 order-2 order-md-1">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='260' viewBox='0 0 500 260'><rect width='500' height='260' rx='12' fill='%23f4f8fb'/><circle cx='250' cy='130' r='82' fill='none' stroke='%236cc04a' stroke-width='10' stroke-dasharray='390 120'/><text x='250' y='125' fill='%230d274d' font-family='Arial' font-size='22' font-weight='bold' text-anchor='middle'>100%</text><text x='250' y='148' fill='%230d274d' font-family='Arial' font-size='12' text-anchor='middle'>Economía Circular</text></svg>" class="img-fluid" alt="esquema 6">
+      </div>
+      <div class="col-12 col-md-6 order-1 order-md-2">
+        <div class="card p-3">
+          <h3>Bloque 6</h3>
+          <p>Texto de prueba sobre soporte.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Filas 9-10 resumidas: ancho completo -->
+  <div class="container-fluid bg-primary text-white text-center p-4 my-4">
+    <h4>Aviso o banner de ancho completo</h4>
+    <p class="mb-0">Aquí resumimos las filas de ancho completo.</p>
+  </div>
+
+  <!-- Penúltima fila: 4 columnas con collapse al hacer clic (1 columna en móvil) -->
+  <div class="container my-4">
+    <div class="row g-3">
+      <div class="col-12 col-md-3">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220' viewBox='0 0 400 220'><rect width='400' height='220' fill='%230d274d'/><text x='200' y='118' fill='%2300bceb' font-family='Arial' font-size='28' font-weight='bold' text-anchor='middle'>CCNA</text></svg>" class="img-fluid" data-bs-toggle="collapse" data-bs-target="#c1" alt="img 1">
+        <div class="collapse mt-2" id="c1">
+          <div class="card card-body p-2">Info extra 1</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-3">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220' viewBox='0 0 400 220'><rect width='400' height='220' fill='%23049fd9'/><text x='200' y='118' fill='white' font-family='Arial' font-size='28' font-weight='bold' text-anchor='middle'>DevNet</text></svg>" class="img-fluid" data-bs-toggle="collapse" data-bs-target="#c2" alt="img 2">
+        <div class="collapse mt-2" id="c2">
+          <div class="card card-body p-2">Info extra 2</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-3">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220' viewBox='0 0 400 220'><rect width='400' height='220' fill='%231b4f72'/><text x='200' y='118' fill='%236cc04a' font-family='Arial' font-size='26' font-weight='bold' text-anchor='middle'>NetAcad</text></svg>" class="img-fluid" data-bs-toggle="collapse" data-bs-target="#c3" alt="img 3">
+        <div class="collapse mt-2" id="c3">
+          <div class="card card-body p-2">Info extra 3</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-3">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='220' viewBox='0 0 400 220'><rect width='400' height='220' fill='%230b3c5d'/><text x='200' y='118' fill='white' font-family='Arial' font-size='26' font-weight='bold' text-anchor='middle'>Talos Intel</text></svg>" class="img-fluid" data-bs-toggle="collapse" data-bs-target="#c4" alt="img 4">
+        <div class="collapse mt-2" id="c4">
+          <div class="card card-body p-2">Info extra 4</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Última fila: redes sociales (normal en grande, accordion en móvil) -->
+  <footer class="container my-4">
+    <div class="d-none d-md-flex justify-content-center gap-4">
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">YouTube</a>
+    </div>
+
+    <div class="accordion d-md-none" id="redesAcc">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#redesBody">
+            Redes sociales
+          </button>
+        </h2>
+        <div id="redesBody" class="accordion-collapse collapse" data-bs-parent="#redesAcc">
+          <div class="accordion-body">
+            <a href="#" class="d-block">Facebook</a>
+            <a href="#" class="d-block">Twitter</a>
+            <a href="#" class="d-block">LinkedIn</a>
+            <a href="#" class="d-block">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

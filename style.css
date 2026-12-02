@@ -1,0 +1,79 @@
+/* =========================================================
+   ESTILOS PERSONALIZADOS MAQUETA CISCO (Bootstrap 5)
+   ========================================================= */
+
+:root {
+  --cisco-navy: #0d274d;
+  --cisco-blue: #049fd9;
+  --cisco-cyan: #00bceb;
+  --cisco-green: #6cc04a;
+  --cisco-bg-soft: #f4f8fb;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1e293b;
+}
+
+/* Hero / Jumbotron */
+.hero-card {
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.hero-bg-img {
+  min-height: 420px;
+  object-fit: cover;
+}
+
+/* Botón corporativo Cisco */
+.btn-cisco-primary {
+  background-color: var(--cisco-blue);
+  border-color: var(--cisco-blue);
+  color: #ffffff;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-cisco-primary:hover {
+  background-color: #0382b3;
+  border-color: #0382b3;
+  color: #ffffff;
+}
+
+/* Cajas de diagramas esquemáticos (Filas en damero) */
+.diagram-box {
+  background-color: var(--cisco-bg-soft);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.diagram-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(13, 39, 77, 0.08);
+}
+
+/* Sección de ancho completo oscura */
+.bg-cisco-dark {
+  background: linear-gradient(135deg, var(--cisco-navy) 0%, #163b70 100%);
+}
+
+/* Tarjetas interactivas con Collapse */
+.recurso-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recurso-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Iconos sociales en escritorio */
+.social-link {
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+  color: var(--cisco-blue) !important;
+  transform: scale(1.12);
+}
